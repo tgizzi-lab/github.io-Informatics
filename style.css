@@ -1,0 +1,53 @@
+body {
+  background-color: lightslategray;
+ margin: 20px; 
+  text-align: center
+}
+
+.work-card{
+  text-align: center;
+  margin: auto;
+  max-width: 600px;
+}
+
+p {
+  background-color: Black;
+  //width: 25%;
+  border: 10px solid blue;
+  padding: 50px;
+  margin: 20px;
+  
+}
+
+h1 {
+  color: lightcyan;
+  text-decoration: bold;
+  text-align: center;
+  font-family: 'calibri';
+
+}
+h2 {
+  color: black;
+  font-family: 'calibri';
+  text-align: center;
+}
+p {
+  color: white;
+  font-family: 'calibri'
+  text-align: center;
+}
+h3 {
+  color: black;
+  font-family: 'calibri'
+  text-align: center;
+}
+li {
+  color: whitesmoke;
+  font-family: 'calibri'
+  text-align: center;
+}
+summary {
+  color: whitesmoke;
+  font-family: 'calibri'
+  text-align: center;
+}
