@@ -1,7 +1,7 @@
 body {
   background-color: lightslategray;
  margin: 20px; 
-  text-align: center
+text-align: center
 }
 
 .work-card{
@@ -12,7 +12,6 @@ body {
 
 p {
   background-color: Black;
-  //width: 25%;
   border: 10px solid blue;
   padding: 50px;
   margin: 20px;
@@ -51,3 +50,8 @@ summary {
   font-family: 'calibri'
   text-align: center;
 }
+
+ul {
+  color: whitesmoke;
+  font-family: 'calibri'
+  text-align: center;
